@@ -12,35 +12,25 @@ __pycache__/
 .venv/
 venv/
 venvs/
-
 # Node
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-
 # Build / caches / temp
 cache/
 tmp/
 logs/
 *.log
-
 # Models / weights
 models/
-
 # Keys / secrets
 ssh/
 *.pem
 *.key
-
 # Misc
 _sanity/
-
-# OpenVSCode server binaries (too large for GitHub)
-apps/openvscode-server.tgz
-apps/openvscode-server-v1.106.3-linux-x64/
-
 # OpenVSCode server binaries (too large for GitHub)
 apps/openvscode-server.tgz
 apps/openvscode-server-v1.106.3-linux-x64/
