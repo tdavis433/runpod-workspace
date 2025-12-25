@@ -40,3 +40,7 @@ _sanity/
 # OpenVSCode server binaries (too large for GitHub)
 apps/openvscode-server.tgz
 apps/openvscode-server-v1.106.3-linux-x64/
+
+# OpenVSCode server binaries (too large for GitHub)
+apps/openvscode-server.tgz
+apps/openvscode-server-v1.106.3-linux-x64/
