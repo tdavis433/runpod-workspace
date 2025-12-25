@@ -1,0 +1,38 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+venvs/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / caches / temp
+cache/
+tmp/
+logs/
+*.log
+
+# Models / weights
+models/
+
+# Keys / secrets
+ssh/
+*.pem
+*.key
+
+# Misc
+_sanity/
